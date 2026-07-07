@@ -96,9 +96,9 @@ class League:
             q = returning_queens[0]
             old_rank = self.cast.return_queen(q)
             # Other queens need to drop down to the appropriate rank
-            for q in self.cast.get_queens():
-                if q.get_rank() >= old_rank:
-                    q.rank += 1
+            for q_name, q_obj in self.cast.get_queens().iterrows():
+                if q_obj["queen"].get_rank() >= old_rank:
+                    q_obj["queen"].rank += 1
 
     def _eliminate_queens(self, queens, episode_number):
         """Eliminate the given queens and calculate their ranks."""
