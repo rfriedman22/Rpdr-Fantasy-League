@@ -149,11 +149,11 @@ This is how everybody ranked the queens this season:
 
 Here's how everybody is doing overall this season:
 
-|                   |   Monika |   Olivia |   Ryan |   Evan |   Josh |   Brie |   Emilee |   Jour |
-|:------------------|---------:|---------:|-------:|-------:|-------:|-------:|---------:|-------:|
-| Performance Score |      320 |      330 |    260 |    300 |    260 |    245 |      275 |    220 |
-| Rank Score        |       81 |       57 |    111 |     66 |    102 |     90 |       57 |     84 |
-| Total Score       |      401 |      387 |    371 |    366 |    362 |    335 |      332 |    304 |
+|                   |   Olivia |   Evan |   Ryan |   Monika |   Josh |   Emilee |   Brie |   Jour |
+|:------------------|---------:|-------:|-------:|---------:|-------:|---------:|-------:|-------:|
+| Performance Score |      360 |    360 |    260 |      350 |    260 |      360 |    305 |    250 |
+| Rank Score        |      120 |    108 |    183 |       90 |    174 |       66 |     99 |    111 |
+| Total Score       |      480 |    468 |    443 |      440 |    434 |      426 |    404 |    361 |
 
 ![Total Scores](plots/total_scores.png)
 
@@ -176,4 +176,3 @@ Here's how well everyone's team is doing on a week-to-week basis:
 Here is the breakdown of how each queen scored each week:
 
 ![Weekly Performance Scores](plots/weekly_performance_scores.png)
-
