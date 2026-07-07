@@ -1,0 +1,45 @@
+{
+    "episode": 10,
+    "finale": false,
+    "queen_eliminated": [
+        "Kennedy Davenport"
+    ],
+    "returning_queen": [
+        "Joey Jay"
+    ],
+    "performance": {
+        "tops": [
+        ],
+        "win_main_challenge": [
+            "Crystal Methyd"
+        ],
+        "bottoms": [
+        ],
+        "lip_sync_for_your_life": [
+            "Kennedy Davenport",
+            "A'keria C. Davenport"
+        ],
+        "lip_sync_winner": [
+            "A'keria C. Davenport"
+        ],
+        "win_mini_challenge": [
+        ],
+        "double_sashay": false,
+        "double_shantay": false,
+        "runway_malfunction": [],
+        "wig_reveal": [
+            "A'keria C. Davenport"
+        ],
+        "lip_sync_malfunction": [],
+        "miss_congeniality": [],
+        "wins_lip_sync_smackdown": [],
+        "receive_mvq_vote": [],
+        "wild_card": [
+            "Joey Jay"
+        ]
+    },
+    "finale_data": {
+        "winner": [],
+        "runners_up": []
+    }
+}
