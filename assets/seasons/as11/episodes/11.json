@@ -1,0 +1,39 @@
+{
+    "episode": 11,
+    "finale": false,
+    "queen_eliminated": [
+        "Sam Star"
+    ],
+    "returning_queen": [],
+    "performance": {
+        "tops": [
+        ],
+        "win_main_challenge": [
+            "Crystal Methyd"
+        ],
+        "bottoms": [
+            "Sam Star",
+            "A'Keria C. Davenport"
+        ],
+        "lip_sync_for_your_life": [],
+        "lip_sync_winner": [
+            "A'Keria C. Davenport"
+        ],
+        "win_mini_challenge": [
+            "Sam Star"
+        ],
+        "double_sashay": false,
+        "double_shantay": false,
+        "runway_malfunction": [],
+        "wig_reveal": [],
+        "lip_sync_malfunction": [],
+        "miss_congeniality": [],
+        "wins_lip_sync_smackdown": [],
+        "receive_mvq_vote": [],
+        "wild_card": []
+    },
+    "finale_data": {
+        "winner": [],
+        "runners_up": []
+    }
+}
