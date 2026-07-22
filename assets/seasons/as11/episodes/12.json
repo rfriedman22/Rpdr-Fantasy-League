@@ -1,0 +1,45 @@
+{
+    "episode": 12,
+    "finale": true,
+    "queen_eliminated": [
+        "Dawn",
+        "A'keria C. Davenport",
+        "Silky Nutmeg Ganache",
+        "Jasmine Kennedie"
+    ],
+    "returning_queen": [],
+    "performance": {
+        "tops": [
+        ],
+        "win_main_challenge": [
+        ],
+        "bottoms": [
+        ],
+        "lip_sync_for_your_life": [],
+        "lip_sync_winner": [
+            "Silky Nutmeg Ganache",
+            "Joey Jay",
+            "Joey Jay",
+            "Crystal Methyd"
+        ],
+        "win_mini_challenge": [
+        ],
+        "double_sashay": false,
+        "double_shantay": false,
+        "runway_malfunction": [],
+        "wig_reveal": [],
+        "lip_sync_malfunction": [],
+        "miss_congeniality": [],
+        "wins_lip_sync_smackdown": [],
+        "receive_mvq_vote": [],
+        "wild_card": []
+    },
+    "finale_data": {
+        "winner": [
+            "Crystal Methyd"
+        ],
+        "runners_up": [
+            "Joey Jay"
+        ]
+    }
+}
