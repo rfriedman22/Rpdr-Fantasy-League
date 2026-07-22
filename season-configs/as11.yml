@@ -7,7 +7,7 @@ episodes_dir: "assets/seasons/as11/episodes/"
 intro_text: "This is the fantasy league for Season 11 (2026) of RuPaul's Drag Race All Stars."
 rank_scores_cmap: "plasma"
 performance_cmap: "PuOr_r"
-invert_rank_annotation: false
+invert_rank_annotation: true
 invert_performance_annotation: false
 bar_color: "hotpink"
 second_bar_color: "mediumturquoise"

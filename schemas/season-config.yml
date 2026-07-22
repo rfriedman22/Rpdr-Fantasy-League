@@ -7,7 +7,7 @@ episodes_dir: "assets/seasons/17/episodes/"
 intro_text: ""
 rank_scores_cmap: "plasma"
 performance_cmap: "PuOr_r"
-invert_rank_annotation: false
+invert_rank_annotation: true
 invert_performance_annotation: false
 bar_color: "hotpink"
 second_bar_color: "mediumturquoise"
