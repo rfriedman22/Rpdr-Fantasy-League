@@ -83,12 +83,12 @@ You will also earn points based on the **accuracy of your rankings.** Based on h
 |      2 |                  15 |                   15 |
 |      3 |                  10 |                   10 |
 |      4 |                  10 |                   10 |
-|      5 |                   4 |                    4 |
-|      6 |                   4 |                    4 |
-|      7 |                   4 |                    4 |
-|      8 |                   3 |                    3 |
-|      9 |                   3 |                    3 |
-|     10 |                   2 |                    2 |
+|      5 |                   5 |                    5 |
+|      6 |                   5 |                    5 |
+|      7 |                   3 |                    3 |
+|      8 |                   2 |                    2 |
+|      9 |                   1 |                    1 |
+|     10 |                   1 |                    1 |
 |     11 |                   1 |                    1 |
 |     12 |                   1 |                    1 |
 |     13 |                   1 |                    1 |
@@ -147,13 +147,13 @@ This is how everybody ranked the queens this season:
 
 ## Total Scores
 
-Here's how everybody is doing overall this season:
+Here's how everybody did overall this season:
 
-|                   |   Olivia |   Evan |   Ryan |   Monika |   Josh |   Emilee |   Brie |   Jour |
-|:------------------|---------:|-------:|-------:|---------:|-------:|---------:|-------:|-------:|
-| Performance Score |      360 |    360 |    260 |      350 |    260 |      360 |    305 |    250 |
-| Rank Score        |      120 |    108 |    183 |       90 |    174 |       66 |     99 |    111 |
-| Total Score       |      480 |    468 |    443 |      440 |    434 |      426 |    404 |    361 |
+|                   |   Emilee |   Brie |   Evan |   Monika |   Olivia |   Jour |   Josh |   Ryan |
+|:------------------|---------:|-------:|-------:|---------:|---------:|-------:|-------:|-------:|
+| Performance Score |      435 |    385 |    440 |      390 |      400 |    290 |    260 |    260 |
+| Rank Score        |     1001 |    940 |    851 |      803 |      784 |    759 |    429 |    331 |
+| Total Score       |     1436 |   1325 |   1291 |     1193 |     1184 |   1049 |    689 |    591 |
 
 ![Total Scores](plots/total_scores.png)
 
@@ -169,7 +169,7 @@ Here is how every queen finished and how many points they earned for each contes
 
 ## Performance Scores
 
-Here's how well everyone's team is doing on a week-to-week basis:
+Here's how well everyone's team did on a week-to-week basis:
 
 ![Weekly Scores](plots/weekly_scores.png)
 
