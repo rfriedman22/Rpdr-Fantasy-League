@@ -4,7 +4,7 @@ title: Season 19
 # RuPaul's Drag Race Season 19 Fantasy League
 
 
-This is the fantasy league for Season 19 (2027) of RuPaul's Drag Race. To submit a team, contact me. All teams are due before January 7, 2027 by 8:00 PM Eastern / 5:00 PM Pacific.
+This is the fantasy league for Season 19 (2027) of RuPaul's Drag Race. To submit a team, contact me. All teams are due before January 8, 2027 by 8:00 PM Eastern / 5:00 PM Pacific.
 
 
 This season's queens are:
