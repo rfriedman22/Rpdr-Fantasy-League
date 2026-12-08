@@ -2,5 +2,6 @@ page_dir: seasons
 leagues:
   - 17
   - 18
+  - 19
   - as11
-current: as11
+current: 19
